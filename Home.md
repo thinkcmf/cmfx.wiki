@@ -1,1 +1,1 @@
-Welcome to the cmfx wiki!
+Welcome to the cmfx wiki! hello world
